@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 1,
+    "name": "Produto 1 - Eletr\u00f4nicos",
+    "price": 56.99,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 2,
+    "name": "Produto 2 - Brinquedos",
+    "price": 61.96,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 3,
+    "name": "Produto 3 - Eletr\u00f4nicos",
+    "price": 31.85,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 4,
+    "name": "Produto 4 - Eletr\u00f4nicos",
+    "price": 44.54,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 5,
+    "name": "Produto 5 - Acess\u00f3rios",
+    "price": 28.54,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 6,
+    "name": "Produto 6 - Acess\u00f3rios",
+    "price": 24.53,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 7,
+    "name": "Produto 7 - Acess\u00f3rios",
+    "price": 77.36,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 8,
+    "name": "Produto 8 - Manicure & Unhas",
+    "price": 122.98,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 9,
+    "name": "Produto 9 - PC & Gamer",
+    "price": 128.63,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 10,
+    "name": "Produto 10 - PC & Gamer",
+    "price": 29.02,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 11,
+    "name": "Produto 11 - PC & Gamer",
+    "price": 37.92,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 12,
+    "name": "Produto 12 - Manicure & Unhas",
+    "price": 72.22,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 13,
+    "name": "Produto 13 - Acess\u00f3rios",
+    "price": 126.13,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 14,
+    "name": "Produto 14 - Manicure & Unhas",
+    "price": 67.98,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 15,
+    "name": "Produto 15 - Acess\u00f3rios",
+    "price": 63.85,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 16,
+    "name": "Produto 16 - Eletr\u00f4nicos",
+    "price": 42.58,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 17,
+    "name": "Produto 17 - Eletr\u00f4nicos",
+    "price": 36.81,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 18,
+    "name": "Produto 18 - Brinquedos",
+    "price": 114.45,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 19,
+    "name": "Produto 19 - Brinquedos",
+    "price": 22.54,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 20,
+    "name": "Produto 20 - PC & Gamer",
+    "price": 94.87,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 21,
+    "name": "Produto 21 - Manicure & Unhas",
+    "price": 23.23,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 22,
+    "name": "Produto 22 - Manicure & Unhas",
+    "price": 38.55,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 23,
+    "name": "Produto 23 - Brinquedos",
+    "price": 127.03,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 24,
+    "name": "Produto 24 - Acess\u00f3rios",
+    "price": 83.22,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 25,
+    "name": "Produto 25 - Manicure & Unhas",
+    "price": 43.03,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 26,
+    "name": "Produto 26 - Manicure & Unhas",
+    "price": 22.56,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 27,
+    "name": "Produto 27 - PC & Gamer",
+    "price": 26.56,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 28,
+    "name": "Produto 28 - Brinquedos",
+    "price": 68.88,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 29,
+    "name": "Produto 29 - Brinquedos",
+    "price": 86.9,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 30,
+    "name": "Produto 30 - Brinquedos",
+    "price": 70.92,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 31,
+    "name": "Produto 31 - Acess\u00f3rios",
+    "price": 45.71,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 32,
+    "name": "Produto 32 - Brinquedos",
+    "price": 126.87,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 33,
+    "name": "Produto 33 - Acess\u00f3rios",
+    "price": 108.69,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 34,
+    "name": "Produto 34 - Brinquedos",
+    "price": 78.4,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 35,
+    "name": "Produto 35 - PC & Gamer",
+    "price": 109.22,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 36,
+    "name": "Produto 36 - Acess\u00f3rios",
+    "price": 105.01,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 37,
+    "name": "Produto 37 - PC & Gamer",
+    "price": 108.15,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 38,
+    "name": "Produto 38 - PC & Gamer",
+    "price": 43.26,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 39,
+    "name": "Produto 39 - Brinquedos",
+    "price": 35.16,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 40,
+    "name": "Produto 40 - PC & Gamer",
+    "price": 30.11,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 41,
+    "name": "Produto 41 - Acess\u00f3rios",
+    "price": 60.35,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 42,
+    "name": "Produto 42 - Manicure & Unhas",
+    "price": 77.75,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 43,
+    "name": "Produto 43 - Brinquedos",
+    "price": 85.96,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 44,
+    "name": "Produto 44 - Eletr\u00f4nicos",
+    "price": 73.95,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 45,
+    "name": "Produto 45 - PC & Gamer",
+    "price": 104.12,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 46,
+    "name": "Produto 46 - Acess\u00f3rios",
+    "price": 60.48,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 47,
+    "name": "Produto 47 - Acess\u00f3rios",
+    "price": 121.28,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 48,
+    "name": "Produto 48 - PC & Gamer",
+    "price": 107.59,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 49,
+    "name": "Produto 49 - Brinquedos",
+    "price": 126.98,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 50,
+    "name": "Produto 50 - Manicure & Unhas",
+    "price": 65.41,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 51,
+    "name": "Produto 51 - Acess\u00f3rios",
+    "price": 77.16,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 52,
+    "name": "Produto 52 - Manicure & Unhas",
+    "price": 30.71,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 53,
+    "name": "Produto 53 - Eletr\u00f4nicos",
+    "price": 29.99,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 54,
+    "name": "Produto 54 - PC & Gamer",
+    "price": 123.52,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 55,
+    "name": "Produto 55 - Eletr\u00f4nicos",
+    "price": 64.4,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 56,
+    "name": "Produto 56 - Acess\u00f3rios",
+    "price": 36.42,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 57,
+    "name": "Produto 57 - Brinquedos",
+    "price": 100.65,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 58,
+    "name": "Produto 58 - Manicure & Unhas",
+    "price": 42.67,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 59,
+    "name": "Produto 59 - Eletr\u00f4nicos",
+    "price": 46.89,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 60,
+    "name": "Produto 60 - Brinquedos",
+    "price": 22.26,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 61,
+    "name": "Produto 61 - PC & Gamer",
+    "price": 67.07,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 62,
+    "name": "Produto 62 - Eletr\u00f4nicos",
+    "price": 32.29,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 63,
+    "name": "Produto 63 - Brinquedos",
+    "price": 91.45,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 64,
+    "name": "Produto 64 - Manicure & Unhas",
+    "price": 50.96,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 65,
+    "name": "Produto 65 - Acess\u00f3rios",
+    "price": 35.23,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 66,
+    "name": "Produto 66 - Brinquedos",
+    "price": 87.15,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 67,
+    "name": "Produto 67 - Eletr\u00f4nicos",
+    "price": 71.41,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 68,
+    "name": "Produto 68 - Manicure & Unhas",
+    "price": 79.14,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 69,
+    "name": "Produto 69 - Acess\u00f3rios",
+    "price": 38.86,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 70,
+    "name": "Produto 70 - Acess\u00f3rios",
+    "price": 95.84,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 71,
+    "name": "Produto 71 - PC & Gamer",
+    "price": 119.07,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 72,
+    "name": "Produto 72 - Brinquedos",
+    "price": 52.05,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 73,
+    "name": "Produto 73 - PC & Gamer",
+    "price": 40.75,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 74,
+    "name": "Produto 74 - Acess\u00f3rios",
+    "price": 38.54,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 75,
+    "name": "Produto 75 - Eletr\u00f4nicos",
+    "price": 104.44,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 76,
+    "name": "Produto 76 - Acess\u00f3rios",
+    "price": 89.3,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 77,
+    "name": "Produto 77 - Manicure & Unhas",
+    "price": 81.31,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 78,
+    "name": "Produto 78 - Acess\u00f3rios",
+    "price": 91.72,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 79,
+    "name": "Produto 79 - Brinquedos",
+    "price": 87.71,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 80,
+    "name": "Produto 80 - Acess\u00f3rios",
+    "price": 39.68,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 81,
+    "name": "Produto 81 - Brinquedos",
+    "price": 51.38,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 82,
+    "name": "Produto 82 - Acess\u00f3rios",
+    "price": 34.97,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 83,
+    "name": "Produto 83 - Manicure & Unhas",
+    "price": 80.24,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 84,
+    "name": "Produto 84 - Acess\u00f3rios",
+    "price": 54.54,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 85,
+    "name": "Produto 85 - Eletr\u00f4nicos",
+    "price": 120.78,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 86,
+    "name": "Produto 86 - Eletr\u00f4nicos",
+    "price": 23.53,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 87,
+    "name": "Produto 87 - Brinquedos",
+    "price": 23.97,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 88,
+    "name": "Produto 88 - Eletr\u00f4nicos",
+    "price": 110.01,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 89,
+    "name": "Produto 89 - Eletr\u00f4nicos",
+    "price": 84.82,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 90,
+    "name": "Produto 90 - Brinquedos",
+    "price": 109.18,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 91,
+    "name": "Produto 91 - Brinquedos",
+    "price": 116.66,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 92,
+    "name": "Produto 92 - PC & Gamer",
+    "price": 104.32,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 93,
+    "name": "Produto 93 - Manicure & Unhas",
+    "price": 101.55,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 94,
+    "name": "Produto 94 - Eletr\u00f4nicos",
+    "price": 27.55,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 95,
+    "name": "Produto 95 - Manicure & Unhas",
+    "price": 35.25,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 96,
+    "name": "Produto 96 - Eletr\u00f4nicos",
+    "price": 27.31,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 97,
+    "name": "Produto 97 - Manicure & Unhas",
+    "price": 83.72,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 98,
+    "name": "Produto 98 - Acess\u00f3rios",
+    "price": 77.27,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 99,
+    "name": "Produto 99 - Acess\u00f3rios",
+    "price": 112.39,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 100,
+    "name": "Produto 100 - Eletr\u00f4nicos",
+    "price": 123.19,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 101,
+    "name": "Produto 101 - Manicure & Unhas",
+    "price": 90.56,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 102,
+    "name": "Produto 102 - Brinquedos",
+    "price": 78.16,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 103,
+    "name": "Produto 103 - Acess\u00f3rios",
+    "price": 22.87,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 104,
+    "name": "Produto 104 - Manicure & Unhas",
+    "price": 40.98,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 105,
+    "name": "Produto 105 - PC & Gamer",
+    "price": 79.44,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 106,
+    "name": "Produto 106 - PC & Gamer",
+    "price": 67.92,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 107,
+    "name": "Produto 107 - PC & Gamer",
+    "price": 83.76,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 108,
+    "name": "Produto 108 - Acess\u00f3rios",
+    "price": 126.35,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 109,
+    "name": "Produto 109 - Manicure & Unhas",
+    "price": 111.17,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 110,
+    "name": "Produto 110 - Brinquedos",
+    "price": 24.46,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 111,
+    "name": "Produto 111 - Acess\u00f3rios",
+    "price": 95.33,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 112,
+    "name": "Produto 112 - Acess\u00f3rios",
+    "price": 88.88,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 113,
+    "name": "Produto 113 - Acess\u00f3rios",
+    "price": 52.19,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 114,
+    "name": "Produto 114 - PC & Gamer",
+    "price": 28.2,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 115,
+    "name": "Produto 115 - Eletr\u00f4nicos",
+    "price": 115.84,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 116,
+    "name": "Produto 116 - Brinquedos",
+    "price": 88.07,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 117,
+    "name": "Produto 117 - Acess\u00f3rios",
+    "price": 40.39,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 118,
+    "name": "Produto 118 - Manicure & Unhas",
+    "price": 121.79,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 119,
+    "name": "Produto 119 - Eletr\u00f4nicos",
+    "price": 117.42,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 120,
+    "name": "Produto 120 - Acess\u00f3rios",
+    "price": 31.51,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 121,
+    "name": "Produto 121 - PC & Gamer",
+    "price": 93.5,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 122,
+    "name": "Produto 122 - Brinquedos",
+    "price": 94.17,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 123,
+    "name": "Produto 123 - PC & Gamer",
+    "price": 127.81,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 124,
+    "name": "Produto 124 - Brinquedos",
+    "price": 23.2,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 125,
+    "name": "Produto 125 - Acess\u00f3rios",
+    "price": 116.69,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 126,
+    "name": "Produto 126 - Eletr\u00f4nicos",
+    "price": 42.79,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 127,
+    "name": "Produto 127 - PC & Gamer",
+    "price": 27.39,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 128,
+    "name": "Produto 128 - Brinquedos",
+    "price": 43.81,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 129,
+    "name": "Produto 129 - Brinquedos",
+    "price": 36.64,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 130,
+    "name": "Produto 130 - Manicure & Unhas",
+    "price": 120.64,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 131,
+    "name": "Produto 131 - Acess\u00f3rios",
+    "price": 28.3,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 132,
+    "name": "Produto 132 - Acess\u00f3rios",
+    "price": 41.16,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 133,
+    "name": "Produto 133 - Manicure & Unhas",
+    "price": 39.43,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 134,
+    "name": "Produto 134 - Eletr\u00f4nicos",
+    "price": 53.57,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 135,
+    "name": "Produto 135 - Acess\u00f3rios",
+    "price": 48.02,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 136,
+    "name": "Produto 136 - Acess\u00f3rios",
+    "price": 29.29,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 137,
+    "name": "Produto 137 - Acess\u00f3rios",
+    "price": 122.96,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 138,
+    "name": "Produto 138 - Manicure & Unhas",
+    "price": 120.36,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 139,
+    "name": "Produto 139 - Eletr\u00f4nicos",
+    "price": 114.38,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 140,
+    "name": "Produto 140 - PC & Gamer",
+    "price": 124.84,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 141,
+    "name": "Produto 141 - Acess\u00f3rios",
+    "price": 83.33,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 142,
+    "name": "Produto 142 - Manicure & Unhas",
+    "price": 85.53,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 143,
+    "name": "Produto 143 - Manicure & Unhas",
+    "price": 125.33,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 144,
+    "name": "Produto 144 - PC & Gamer",
+    "price": 109.65,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 145,
+    "name": "Produto 145 - Eletr\u00f4nicos",
+    "price": 75.43,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 146,
+    "name": "Produto 146 - Eletr\u00f4nicos",
+    "price": 87.21,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 147,
+    "name": "Produto 147 - Manicure & Unhas",
+    "price": 75.55,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 148,
+    "name": "Produto 148 - Manicure & Unhas",
+    "price": 58.48,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 149,
+    "name": "Produto 149 - Brinquedos",
+    "price": 40.17,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 150,
+    "name": "Produto 150 - Acess\u00f3rios",
+    "price": 101.15,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 151,
+    "name": "Produto 151 - PC & Gamer",
+    "price": 66.91,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 152,
+    "name": "Produto 152 - Manicure & Unhas",
+    "price": 32.97,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 153,
+    "name": "Produto 153 - Acess\u00f3rios",
+    "price": 30.0,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 154,
+    "name": "Produto 154 - Acess\u00f3rios",
+    "price": 122.01,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 155,
+    "name": "Produto 155 - PC & Gamer",
+    "price": 72.33,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 156,
+    "name": "Produto 156 - Manicure & Unhas",
+    "price": 26.02,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 157,
+    "name": "Produto 157 - PC & Gamer",
+    "price": 76.9,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 158,
+    "name": "Produto 158 - PC & Gamer",
+    "price": 72.68,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 159,
+    "name": "Produto 159 - Acess\u00f3rios",
+    "price": 112.9,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 160,
+    "name": "Produto 160 - Eletr\u00f4nicos",
+    "price": 38.65,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 161,
+    "name": "Produto 161 - Acess\u00f3rios",
+    "price": 125.88,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 162,
+    "name": "Produto 162 - Acess\u00f3rios",
+    "price": 120.87,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 163,
+    "name": "Produto 163 - Acess\u00f3rios",
+    "price": 60.38,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 164,
+    "name": "Produto 164 - Brinquedos",
+    "price": 88.04,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 165,
+    "name": "Produto 165 - PC & Gamer",
+    "price": 103.31,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 166,
+    "name": "Produto 166 - Eletr\u00f4nicos",
+    "price": 76.74,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 167,
+    "name": "Produto 167 - Manicure & Unhas",
+    "price": 30.35,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 168,
+    "name": "Produto 168 - PC & Gamer",
+    "price": 123.16,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 169,
+    "name": "Produto 169 - PC & Gamer",
+    "price": 45.05,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 170,
+    "name": "Produto 170 - Brinquedos",
+    "price": 47.09,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 171,
+    "name": "Produto 171 - Brinquedos",
+    "price": 35.03,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 172,
+    "name": "Produto 172 - Eletr\u00f4nicos",
+    "price": 113.44,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 173,
+    "name": "Produto 173 - PC & Gamer",
+    "price": 123.12,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 174,
+    "name": "Produto 174 - PC & Gamer",
+    "price": 56.24,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 175,
+    "name": "Produto 175 - PC & Gamer",
+    "price": 47.56,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 176,
+    "name": "Produto 176 - Manicure & Unhas",
+    "price": 22.46,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 177,
+    "name": "Produto 177 - Brinquedos",
+    "price": 56.21,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 178,
+    "name": "Produto 178 - Eletr\u00f4nicos",
+    "price": 70.3,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 179,
+    "name": "Produto 179 - Brinquedos",
+    "price": 21.72,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 180,
+    "name": "Produto 180 - Brinquedos",
+    "price": 39.95,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 181,
+    "name": "Produto 181 - Brinquedos",
+    "price": 123.17,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 182,
+    "name": "Produto 182 - PC & Gamer",
+    "price": 82.79,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 183,
+    "name": "Produto 183 - Acess\u00f3rios",
+    "price": 86.9,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 184,
+    "name": "Produto 184 - Acess\u00f3rios",
+    "price": 124.58,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 185,
+    "name": "Produto 185 - Manicure & Unhas",
+    "price": 100.38,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 186,
+    "name": "Produto 186 - Manicure & Unhas",
+    "price": 72.04,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 187,
+    "name": "Produto 187 - PC & Gamer",
+    "price": 67.52,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 188,
+    "name": "Produto 188 - Manicure & Unhas",
+    "price": 104.97,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 189,
+    "name": "Produto 189 - Eletr\u00f4nicos",
+    "price": 40.98,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 190,
+    "name": "Produto 190 - PC & Gamer",
+    "price": 48.16,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 191,
+    "name": "Produto 191 - Acess\u00f3rios",
+    "price": 82.23,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 192,
+    "name": "Produto 192 - PC & Gamer",
+    "price": 52.54,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 193,
+    "name": "Produto 193 - Acess\u00f3rios",
+    "price": 79.25,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 194,
+    "name": "Produto 194 - Acess\u00f3rios",
+    "price": 74.93,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 195,
+    "name": "Produto 195 - Manicure & Unhas",
+    "price": 88.18,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 196,
+    "name": "Produto 196 - PC & Gamer",
+    "price": 57.58,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 197,
+    "name": "Produto 197 - Acess\u00f3rios",
+    "price": 79.05,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 198,
+    "name": "Produto 198 - PC & Gamer",
+    "price": 96.55,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 199,
+    "name": "Produto 199 - Manicure & Unhas",
+    "price": 125.59,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 200,
+    "name": "Produto 200 - Manicure & Unhas",
+    "price": 60.62,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 201,
+    "name": "Produto 201 - PC & Gamer",
+    "price": 53.76,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 202,
+    "name": "Produto 202 - Acess\u00f3rios",
+    "price": 67.9,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 203,
+    "name": "Produto 203 - Manicure & Unhas",
+    "price": 79.28,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 204,
+    "name": "Produto 204 - Acess\u00f3rios",
+    "price": 114.21,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 205,
+    "name": "Produto 205 - PC & Gamer",
+    "price": 123.88,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 206,
+    "name": "Produto 206 - Manicure & Unhas",
+    "price": 28.38,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 207,
+    "name": "Produto 207 - Brinquedos",
+    "price": 123.54,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 208,
+    "name": "Produto 208 - Eletr\u00f4nicos",
+    "price": 43.86,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 209,
+    "name": "Produto 209 - Brinquedos",
+    "price": 47.51,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 210,
+    "name": "Produto 210 - PC & Gamer",
+    "price": 108.42,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 211,
+    "name": "Produto 211 - Brinquedos",
+    "price": 114.87,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 212,
+    "name": "Produto 212 - PC & Gamer",
+    "price": 41.96,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 213,
+    "name": "Produto 213 - PC & Gamer",
+    "price": 42.62,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 214,
+    "name": "Produto 214 - Brinquedos",
+    "price": 31.57,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 215,
+    "name": "Produto 215 - PC & Gamer",
+    "price": 29.86,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 216,
+    "name": "Produto 216 - PC & Gamer",
+    "price": 109.33,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 217,
+    "name": "Produto 217 - Eletr\u00f4nicos",
+    "price": 30.19,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 218,
+    "name": "Produto 218 - Brinquedos",
+    "price": 105.29,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 219,
+    "name": "Produto 219 - Manicure & Unhas",
+    "price": 33.49,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 220,
+    "name": "Produto 220 - PC & Gamer",
+    "price": 30.5,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 221,
+    "name": "Produto 221 - Brinquedos",
+    "price": 52.48,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 222,
+    "name": "Produto 222 - Eletr\u00f4nicos",
+    "price": 67.59,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 223,
+    "name": "Produto 223 - Eletr\u00f4nicos",
+    "price": 38.38,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 224,
+    "name": "Produto 224 - PC & Gamer",
+    "price": 52.31,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 225,
+    "name": "Produto 225 - Acess\u00f3rios",
+    "price": 100.19,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 226,
+    "name": "Produto 226 - Brinquedos",
+    "price": 116.14,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 227,
+    "name": "Produto 227 - Manicure & Unhas",
+    "price": 51.42,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 228,
+    "name": "Produto 228 - Eletr\u00f4nicos",
+    "price": 77.12,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 229,
+    "name": "Produto 229 - Brinquedos",
+    "price": 41.94,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 230,
+    "name": "Produto 230 - Brinquedos",
+    "price": 33.36,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 231,
+    "name": "Produto 231 - Brinquedos",
+    "price": 107.14,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 232,
+    "name": "Produto 232 - Eletr\u00f4nicos",
+    "price": 35.74,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 233,
+    "name": "Produto 233 - Eletr\u00f4nicos",
+    "price": 79.89,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 234,
+    "name": "Produto 234 - Eletr\u00f4nicos",
+    "price": 99.73,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 235,
+    "name": "Produto 235 - PC & Gamer",
+    "price": 104.95,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 236,
+    "name": "Produto 236 - Eletr\u00f4nicos",
+    "price": 63.6,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 237,
+    "name": "Produto 237 - Manicure & Unhas",
+    "price": 32.68,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 238,
+    "name": "Produto 238 - Manicure & Unhas",
+    "price": 27.66,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 239,
+    "name": "Produto 239 - Eletr\u00f4nicos",
+    "price": 80.45,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 240,
+    "name": "Produto 240 - Eletr\u00f4nicos",
+    "price": 82.13,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 241,
+    "name": "Produto 241 - Manicure & Unhas",
+    "price": 126.6,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 242,
+    "name": "Produto 242 - Acess\u00f3rios",
+    "price": 60.7,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 243,
+    "name": "Produto 243 - Manicure & Unhas",
+    "price": 32.12,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 244,
+    "name": "Produto 244 - PC & Gamer",
+    "price": 65.92,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 245,
+    "name": "Produto 245 - Acess\u00f3rios",
+    "price": 43.16,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 246,
+    "name": "Produto 246 - Eletr\u00f4nicos",
+    "price": 68.9,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 247,
+    "name": "Produto 247 - Manicure & Unhas",
+    "price": 74.22,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 248,
+    "name": "Produto 248 - Manicure & Unhas",
+    "price": 83.5,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 249,
+    "name": "Produto 249 - PC & Gamer",
+    "price": 37.96,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 250,
+    "name": "Produto 250 - Manicure & Unhas",
+    "price": 98.58,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 251,
+    "name": "Produto 251 - Manicure & Unhas",
+    "price": 116.42,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 252,
+    "name": "Produto 252 - Eletr\u00f4nicos",
+    "price": 58.51,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 253,
+    "name": "Produto 253 - Brinquedos",
+    "price": 103.42,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 254,
+    "name": "Produto 254 - Manicure & Unhas",
+    "price": 46.97,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 255,
+    "name": "Produto 255 - Brinquedos",
+    "price": 94.58,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 256,
+    "name": "Produto 256 - Acess\u00f3rios",
+    "price": 106.12,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 257,
+    "name": "Produto 257 - Brinquedos",
+    "price": 112.02,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 258,
+    "name": "Produto 258 - Acess\u00f3rios",
+    "price": 81.17,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 259,
+    "name": "Produto 259 - Manicure & Unhas",
+    "price": 76.7,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 260,
+    "name": "Produto 260 - PC & Gamer",
+    "price": 64.49,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 261,
+    "name": "Produto 261 - Manicure & Unhas",
+    "price": 32.7,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 262,
+    "name": "Produto 262 - Eletr\u00f4nicos",
+    "price": 37.1,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 263,
+    "name": "Produto 263 - Brinquedos",
+    "price": 28.01,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 264,
+    "name": "Produto 264 - Eletr\u00f4nicos",
+    "price": 114.24,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 265,
+    "name": "Produto 265 - Brinquedos",
+    "price": 51.74,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 266,
+    "name": "Produto 266 - Manicure & Unhas",
+    "price": 71.4,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 267,
+    "name": "Produto 267 - Eletr\u00f4nicos",
+    "price": 64.11,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 268,
+    "name": "Produto 268 - Manicure & Unhas",
+    "price": 45.78,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 269,
+    "name": "Produto 269 - Eletr\u00f4nicos",
+    "price": 50.85,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 270,
+    "name": "Produto 270 - Manicure & Unhas",
+    "price": 126.0,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 271,
+    "name": "Produto 271 - Brinquedos",
+    "price": 35.68,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 272,
+    "name": "Produto 272 - Manicure & Unhas",
+    "price": 109.53,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 273,
+    "name": "Produto 273 - Acess\u00f3rios",
+    "price": 54.22,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 274,
+    "name": "Produto 274 - Brinquedos",
+    "price": 100.5,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 275,
+    "name": "Produto 275 - Acess\u00f3rios",
+    "price": 80.9,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 276,
+    "name": "Produto 276 - Eletr\u00f4nicos",
+    "price": 56.69,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 277,
+    "name": "Produto 277 - Brinquedos",
+    "price": 75.94,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 278,
+    "name": "Produto 278 - Manicure & Unhas",
+    "price": 62.56,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 279,
+    "name": "Produto 279 - Brinquedos",
+    "price": 92.92,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 280,
+    "name": "Produto 280 - PC & Gamer",
+    "price": 103.71,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 281,
+    "name": "Produto 281 - Manicure & Unhas",
+    "price": 125.18,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 282,
+    "name": "Produto 282 - Manicure & Unhas",
+    "price": 39.87,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 283,
+    "name": "Produto 283 - Acess\u00f3rios",
+    "price": 76.12,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 284,
+    "name": "Produto 284 - Acess\u00f3rios",
+    "price": 55.61,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 285,
+    "name": "Produto 285 - Acess\u00f3rios",
+    "price": 65.92,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 286,
+    "name": "Produto 286 - PC & Gamer",
+    "price": 107.95,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 287,
+    "name": "Produto 287 - PC & Gamer",
+    "price": 78.84,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 288,
+    "name": "Produto 288 - Acess\u00f3rios",
+    "price": 51.54,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 289,
+    "name": "Produto 289 - Acess\u00f3rios",
+    "price": 72.3,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 290,
+    "name": "Produto 290 - Brinquedos",
+    "price": 50.83,
+    "category": "Brinquedos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 291,
+    "name": "Produto 291 - Acess\u00f3rios",
+    "price": 122.62,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 292,
+    "name": "Produto 292 - PC & Gamer",
+    "price": 129.7,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 293,
+    "name": "Produto 293 - PC & Gamer",
+    "price": 31.71,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 294,
+    "name": "Produto 294 - Acess\u00f3rios",
+    "price": 80.64,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 295,
+    "name": "Produto 295 - Acess\u00f3rios",
+    "price": 42.68,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 296,
+    "name": "Produto 296 - Manicure & Unhas",
+    "price": 64.1,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 297,
+    "name": "Produto 297 - Eletr\u00f4nicos",
+    "price": 25.17,
+    "category": "Eletr\u00f4nicos",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 298,
+    "name": "Produto 298 - Manicure & Unhas",
+    "price": 76.15,
+    "category": "Manicure & Unhas",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 299,
+    "name": "Produto 299 - PC & Gamer",
+    "price": 110.14,
+    "category": "PC & Gamer",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  },
+  {
+    "id": 300,
+    "name": "Produto 300 - Acess\u00f3rios",
+    "price": 97.62,
+    "category": "Acess\u00f3rios",
+    "image": "https://via.placeholder.com/300x300?text=Buyz"
+  }
+]
